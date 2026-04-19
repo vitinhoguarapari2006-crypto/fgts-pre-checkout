@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sua vaga está reservada — FGTS Turbo</title>
+
+<!-- META PIXEL -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1557851083015112');
+fbq('track', 'PageView');
+fbq('track', 'AddToCart', {
+  content_name: 'FGTS Turbo',
+  content_type: 'product',
+  value: 37.90,
+  currency: 'BRL'
+});
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1557851083015112&ev=PageView&noscript=1"/></noscript>
+
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --gold: #FFB800;
+    --gold-dark: #E09D00;
+    --red: #FF3B3B;
+    --blue: #0066FF;
+    --bg: #0A1428;
+    --bg2: #0F1D3A;
+    --card: #0F1D3A;
+    --border: rgba(255,184,0,0.18);
+    --text: #E8F0FF;
+    --muted: #7A8BA8;
+    --white: #fff;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    min-height: 100vh;
+  }
+
+  .timer-bar {
+    background: var(--red);
+    text-align: center;
+    padding: 12px 20px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .timer-display {
+    background: rgba(0,0,0,0.3);
+    border-radius: 8px;
+    padding: 4px 14px;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 22px;
+    letter-spacing: 2px;
+    color: #fff;
+  }
+
+  .wrap { max-width: 580px; margin: 0 auto; padding: 40px 20px 60px; }
+
+  .top-badge { text-align: center; margin-bottom: 24px; }
+  .top-badge span {
+    display: inline-block;
+    background: rgba(255,184,0,0.12);
+    border: 1px solid var(--border);
+    color: var(--gold);
+    font-size: 12px; font-weight: 700;
+    letter-spacing: 2px; text-transform: uppercase;
+    padding: 7px 20px; border-radius: 100px;
+  }
+
+  .headline { text-align: center; margin-bottom: 28px; }
+  .headline h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(36px, 8vw, 58px);
+    line-height: 1; color: var(--white); margin-bottom: 6px;
+  }
+  .headline h1 span { color: var(--gold); }
+  .headline p { font-size: 16px; color: var(--muted); line-height: 1.6; }
+  .headline p strong { color: var(--text); }
+
+  .order-box {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 28px 24px;
+    margin-bottom: 20px;
+  }
+  .order-title {
+    font-size: 11px; letter-spacing: 3px; color: var(--gold);
+    font-weight: 800; text-transform: uppercase; margin-bottom: 16px;
+  }
+  .order-item {
+    display: flex; align-items: center; gap: 14px;
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(255,184,0,0.08);
+  }
+  .order-item:last-child { border-bottom: none; padding-bottom: 0; }
+  .order-icon { font-size: 22px; flex-shrink: 0; }
+  .order-info h4 { font-size: 14px; font-weight: 800; color: var(--white); margin-bottom: 2px; }
+  .order-info p { font-size: 12px; color: var(--muted); line-height: 1.4; }
+  .order-tag {
+    margin-left: auto;
+    background: rgba(255,184,0,0.12);
+    border: 1px solid var(--border);
+    color: var(--gold);
+    font-size: 10px; font-weight: 900;
+    padding: 3px 10px; border-radius: 100px; flex-shrink: 0;
+  }
+  .order-tag.bonus {
+    background: rgba(255,214,10,0.08);
+    border-color: rgba(255,214,10,0.25);
+    color: #FFD60A;
+  }
+
+  .price-section { text-align: center; margin-bottom: 20px; }
+  .price-old { font-size: 15px; color: var(--muted); text-decoration: line-through; margin-bottom: 4px; }
+  .price-new {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 72px; line-height: 1; color: var(--gold); margin-bottom: 4px;
+  }
+  .price-new sup { font-size: 30px; vertical-align: top; margin-top: 10px; }
+  .price-new span { font-size: 30px; }
+  .price-once { font-size: 13px; color: var(--muted); }
+
+  /* VALOR RECUPERÁVEL */
+  .value-box {
+    background: linear-gradient(135deg, rgba(255,184,0,0.08), rgba(255,184,0,0.04));
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 18px 20px;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+  .value-box .vb-label { font-size: 11px; color: var(--muted); letter-spacing: 1px; text-transform: uppercase; font-weight: 700; margin-bottom: 4px; }
+  .value-box .vb-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 48px; color: var(--gold); line-height: 1; margin-bottom: 4px;
+  }
+  .value-box .vb-sub { font-size: 13px; color: var(--text); }
+  .value-box .vb-cta { font-size: 12px; color: var(--muted); margin-top: 6px; }
+  .value-box .vb-cta strong { color: var(--gold); }
+
+  .testimonial-mini {
+    background: rgba(255,184,0,0.04);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 18px 20px;
+    margin-bottom: 20px;
+  }
+  .testi-header { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .testi-avatar {
+    width: 38px; height: 38px; border-radius: 50%;
+    background: linear-gradient(135deg,#FFB800,#FF8E00);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 13px; font-weight: 900; color: #000; flex-shrink: 0;
+  }
+  .testi-name h5 { font-size: 13px; font-weight: 800; color: var(--white); }
+  .testi-name span { font-size: 11px; color: var(--muted); }
+  .testi-stars { color: var(--gold); font-size: 12px; margin-bottom: 6px; }
+  .testi-text { font-size: 13px; color: var(--text); line-height: 1.55; font-style: italic; }
+  .testi-result {
+    display: inline-block;
+    background: rgba(255,184,0,0.12);
+    border: 1px solid var(--border);
+    color: var(--gold);
+    font-size: 11px; font-weight: 800;
+    padding: 3px 12px; border-radius: 100px; margin-top: 10px;
+  }
+
+  .garantia-mini {
+    display: flex; align-items: center; gap: 14px;
+    background: rgba(255,214,10,0.05);
+    border: 1px solid rgba(255,214,10,0.2);
+    border-radius: 12px;
+    padding: 14px 18px; margin-bottom: 20px;
+  }
+  .garantia-mini .icon { font-size: 28px; flex-shrink: 0; }
+  .garantia-mini p { font-size: 13px; color: var(--text); line-height: 1.5; }
+  .garantia-mini p strong { color: #FFD60A; }
+
+  .cta-wrap { position: relative; margin-bottom: 12px; }
+  .cta-glow {
+    position: absolute; inset: -3px; border-radius: 17px;
+    background: linear-gradient(135deg, var(--gold), var(--blue), var(--gold));
+    background-size: 200% 200%;
+    animation: glow 2s linear infinite;
+    filter: blur(6px); opacity: .6; z-index: 0;
+  }
+  @keyframes glow { 0%{background-position:0% 50%} 50%{background-position:100% 50%} 100%{background-position:0% 50%} }
+  .cta-btn {
+    position: relative; z-index: 1;
+    display: block; width: 100%;
+    background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+    color: #000; font-weight: 900; font-size: 18px;
+    padding: 22px 24px; border-radius: 14px;
+    text-decoration: none; text-align: center; line-height: 1.3;
+    box-shadow: 0 8px 30px rgba(255,184,0,0.35);
+  }
+  .cta-btn .line2 { font-size: 12px; font-weight: 700; opacity: .75; display: block; margin-top: 3px; }
+  .cta-sub { text-align: center; font-size: 12px; color: var(--muted); margin-top: 10px; }
+
+  .social-row {
+    display: flex; align-items: center; justify-content: center;
+    gap: 10px; margin-bottom: 28px;
+  }
+  .avatars { display: flex; }
+  .avatars span {
+    width: 26px; height: 26px; border-radius: 50%;
+    border: 2px solid var(--bg); margin-left: -7px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 10px; font-weight: 900; color: #fff;
+  }
+  .avatars span:first-child { margin-left: 0; }
+  .av1{background:linear-gradient(135deg,#FFB800,#FF8E00);}
+  .av2{background:linear-gradient(135deg,#0066FF,#002855);}
+  .av3{background:linear-gradient(135deg,#FFD35C,#FFB800);}
+  .av4{background:linear-gradient(135deg,#4ECDC4,#0066FF);}
+  .social-text { font-size: 12px; color: var(--muted); font-weight: 600; }
+  .social-text strong { color: var(--gold); }
+</style>
+</head>
+<body>
+
+<!-- TIMER BAR -->
+<div class="timer-bar">
+  <span>⏳ Sua vaga está reservada por:</span>
+  <div class="timer-display" id="timer">15:00</div>
+  <span>Depois o preço volta ao normal</span>
+</div>
+
+<div class="wrap">
+
+  <div class="top-badge">
+    <span>✦ Quase lá — finalize agora ✦</span>
+  </div>
+
+  <div class="headline">
+    <h1>SEU PEDIDO ESTÁ <span>RESERVADO</span></h1>
+    <p>Confirme o que você vai receber e <strong>finalize antes do timer zerar</strong></p>
+  </div>
+
+  <!-- SOCIAL PROOF -->
+  <div class="social-row">
+    <div class="avatars">
+      <span class="av1">MS</span><span class="av2">FL</span><span class="av3">RP</span><span class="av4">KS</span>
+    </div>
+    <div class="social-text"><strong>+850 pessoas</strong> já descobriram o saldo · nota <strong>4.9★</strong></div>
+  </div>
+
+  <!-- VALOR RECUPERÁVEL -->
+  <div class="value-box">
+    <div class="vb-label">Média de FGTS parado por trabalhador CLT</div>
+    <div class="vb-num">R$ 3.200</div>
+    <div class="vb-sub">Você vai descobrir exatamente quanto tem e como sacar em até 7 dias</div>
+    <div class="vb-cta">Por apenas <strong>R$37,90</strong> — menos que 2% do valor médio recuperável</div>
+  </div>
+
+  <!-- RESUMO DO PEDIDO -->
+  <div class="order-box">
+    <div class="order-title">📦 O que você vai receber</div>
+    <div class="order-item">
+      <span class="order-icon">📙</span>
+      <div class="order-info">
+        <h4>Ebook FGTS Turbo</h4>
+        <p>Guia completo — 6 capítulos + plano de 7 dias</p>
+      </div>
+      <span class="order-tag">Principal</span>
+    </div>
+    <div class="order-item">
+      <span class="order-icon">✅</span>
+      <div class="order-info">
+        <h4>Checklist — 10 Pontos Antes de Sacar</h4>
+        <p>Não erre na hora do saque com esse checklist</p>
+      </div>
+      <span class="order-tag bonus">Bônus</span>
+    </div>
+    <div class="order-item">
+      <span class="order-icon">🛠️</span>
+      <div class="order-info">
+        <h4>Guia de Problemas Comuns</h4>
+        <p>Saldo zerado, saque negado — solução pra cada caso</p>
+      </div>
+      <span class="order-tag bonus">Bônus</span>
+    </div>
+    <div class="order-item">
+      <span class="order-icon">🛡️</span>
+      <div class="order-info">
+        <h4>Garantia de 7 dias</h4>
+        <p>Não gostou? Devolução de 100% sem perguntas</p>
+      </div>
+      <span class="order-tag">Incluída</span>
+    </div>
+  </div>
+
+  <!-- PREÇO -->
+  <div class="price-section">
+    <div class="price-old">De R$67</div>
+    <div class="price-new"><sup>R$</sup>37<span>,90</span></div>
+    <div class="price-once">pagamento único · acesso imediato após confirmação</div>
+  </div>
+
+  <!-- DEPOIMENTO -->
+  <div class="testimonial-mini">
+    <div class="testi-header">
+      <div class="testi-avatar">MS</div>
+      <div class="testi-name"><h5>Marcos Souza</h5><span>Eletricista, Recife/PE</span></div>
+    </div>
+    <div class="testi-stars">★★★★★</div>
+    <div class="testi-text">"Trabalhei em 4 empresas antes de virar autônomo. Nunca tinha consultado o FGTS. O ebook me mostrou como achar tudo no app — tinha R$4.800 parados. Saquei em 8 dias."</div>
+    <span class="testi-result">💰 Sacou R$4.800 em 8 dias</span>
+  </div>
+
+  <!-- GARANTIA -->
+  <div class="garantia-mini">
+    <div class="icon">🛡️</div>
+    <p><strong>Garantia total de 7 dias.</strong> Compra, aplica, vê o resultado. Não funcionou? Manda um e-mail e devolvo 100% do valor. Sem burocracia.</p>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta-wrap">
+    <div class="cta-glow"></div>
+    <a href="https://pay.cakto.com.br/xg48on6_854331"
+       class="cta-btn"
+       onclick="fbq('track','InitiateCheckout',{content_name:'FGTS Turbo',value:37.90,currency:'BRL',num_items:1})">
+      SIM! QUERO SACAR MEU FGTS AGORA
+      <span class="line2">Finalizar pedido · R$37,90 · Pix, Cartão ou Boleto</span>
+    </a>
+  </div>
+  <div class="cta-sub">🔒 Ambiente 100% seguro · ⚡ Acesso imediato · 📱 Funciona no celular</div>
+
+</div>
+
+<script>
+(function(){
+  const key = 'preCheckoutFGTS';
+  let end = sessionStorage.getItem(key);
+  if(!end){ end = Date.now() + 15*60*1000; sessionStorage.setItem(key, end); }
+  function tick(){
+    let diff = Math.max(0, end - Date.now());
+    let m = Math.floor(diff/60000);
+    let s = Math.floor((diff%60000)/1000);
+    document.getElementById('timer').textContent =
+      String(m).padStart(2,'0') + ':' + String(s).padStart(2,'0');
+    if(diff === 0) document.querySelector('.timer-bar').style.background = '#333';
+  }
+  tick(); setInterval(tick, 1000);
+})();
+</script>
+</body>
+</html>
